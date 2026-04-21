@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #d5d5d5;
+}
+
+.dot-position {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.bar-position {
+  position: absolute;
+  bottom: 0px;
+  left: 10px;
+}
+
+.dot {
+  background-color: black;
+  border-radius: 50%;
+  border-color: black;
+  width: 20px;
+  height: 20px;
+}
+
+.bar {
+  background-color: blue;
+  border-color: blue;
+  width: 150px;
+  height: 10px;
+}
