@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-container">
+      <section>
+        <h2>Basic form</h2>
+        <div class="form-section">
+          <form action="/action" class="">
+            <div class="flex-item">
+              <label for="name">Name : </label>
+              <input type="text" name="name" id="name" placeholder="username" />
+            </div>
+            <div class="flex-item">
+              <label for="password">Password : </label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="password"
+              />
+            </div>
+            <div class="flex-item">
+              <label for="age">I am 18+: </label>
+              <input type="checkbox" name="age" id="age" checked />
+            </div>
+            <div class="flex-item">
+              <b>Choose your favorite fruit</b>
+              <input type="radio" name="fruit" id="mango" value="mango" />
+              <label for="mango">mango</label>
+              <input
+                type="radio"
+                name="fruit"
+                id="banana"
+                value="banana"
+                checked
+              />
+              <label for="banana">banana</label>
+              <input type="radio" name="fruit" id="apple" value="apple" />
+              <label for="apple">apple</label>
+            </div>
+            <div class="flex-item">
+              <b>Choose your favorite subject</b>
+              <input type="checkbox" name="sub" id="math" value="math" />
+              <label for="math">Math</label>
+              <input type="checkbox" name="sub" id="sci" value="sci" />
+              <label for="sci">Sci</label>
+              <input type="checkbox" name="sub" id="eng" value="eng" checked />
+              <label for="eng">Eng</label>
+            </div>
+            <div class="flex-item">
+              <label for="profession">Profession</label>
+              <select id="profession" name="profession">
+                <option value="">Select your option</option>
+                <option value="developer">Developer</option>
+                <option value="tester" selected>Tester</option>
+              </select>
+            </div>
+            <div class="flex-item">
+              <label for="vol">Volume</label>
+              <input
+                type="range"
+                name="vol"
+                min="10"
+                max="100"
+                step="10"
+                value="20"
+              />
+            </div>
+            <div class="flex-item">
+              <label for="feedback">please give your Valuable feedback</label>
+              <textarea name="feedback" id="feedback"></textarea>
+            </div>
+            <div class="flex-item">
+              <button type="submit">Submit</button>
+              <button type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section>
+        <h2>Google Search form</h2>
+        <form action="https://www.google.com/search" class="form-section">
+          <!-- <label for="q"></label> -->
+          <input type="text" name="q" id="q" placeholder="google search" />
+          <button>Search</button>
+        </form>
+      </section>
+      <section>
+        <h2>Youtube Search form</h2>
+        <form
+          action="https://www.youtube.com/results"
+          target="_blank"
+          class="form-section"
+        >
+          <!-- <label for="q"></label> -->
+          <input
+            type="text"
+            name="search_query"
+            id="search_query"
+            placeholder="youtube search"
+          />
+          <button>Search</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

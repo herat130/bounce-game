@@ -4,11 +4,21 @@
   box-sizing: border-box;
 }
 
-.game-container {
+body {
   position: relative;
   width: 100vw;
   height: 100vh;
+  display: flex;
+  align-items: center;
+  align-content: center;
+}
+
+.game-container {
+  position: relative;
+  width: 80vw;
+  height: 80vh;
   background-color: #d5d5d5;
+  margin: 0 auto;
 }
 
 .dot-position {
@@ -26,14 +36,81 @@
 .dot {
   background-color: black;
   border-radius: 50%;
-  border-color: black;
+  /* background: #de1b76;
+  background: radial-gradient(
+    circle,
+    rgba(222, 27, 118, 1) 0%,
+    rgba(148, 187, 233, 1) 100%
+  ); */
+  background: #2a7b9b;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(61, 42, 184, 1) 50%,
+    rgba(83, 237, 234, 1) 100%
+  );
   width: 20px;
   height: 20px;
 }
 
 .bar {
-  background-color: blue;
-  border-color: blue;
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
   width: 150px;
   height: 10px;
+}
+
+.game-settings {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  background-color: #d5d5d5;
+  border: 1px solid black;
+  z-index: 1;
+  padding: 10px;
+}
+
+input {
+  height: 30px;
+  font-size: 15px;
+  color: #020024;
+  background-color: azure;
+  padding: 4px;
+  border-radius: 4px;
+  margin: 4px;
+}
+
+button{
+  padding: 4px 10px;
+  font-size: 14px;
+  color: white;
+  background-color: #2a7b9b;
+  margin-left: 10px;
+}
+
+.form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  margin: 16px 0px;
+  padding: 16px 16px;
+}
+.flex-form {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 200px;
+}
+
+.flex-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 16px;
 }

@@ -1,0 +1,10 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "main": "index.html",
+  "license": "MIT",
+  "type": "module",
+  "scripts":{
+    "start": "node ./index.html"
+  }
+}
